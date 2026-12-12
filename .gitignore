@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# iOS (ios/) — see ios/.gitignore for details
+ios/build/
+ios/DerivedData/
+ios/PassportReader.xcodeproj/
+
+# Java (server/) — see server/.gitignore for details
+server/build/
+server/.gradle/
+server/csca/*.cer
+server/csca/*.crt
+server/csca/*.pem
+server/csca/*.ml
+server/samples/
+
+# ios/ and server/ are separate repos
+ios/
+server/
+.vscode/
